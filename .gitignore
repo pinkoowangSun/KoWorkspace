@@ -1,0 +1,10 @@
+node_modules/
+dist/
+*.local
+.DS_Store
+
+# Personal notes — keep out of version control
+Sparkles/
+
+# Environment variables (contains API keys)
+.env
